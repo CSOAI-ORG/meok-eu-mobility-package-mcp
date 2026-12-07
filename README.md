@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-eu-mobility-package-mcp -->
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-eu-mobility-package-mcp.html)
 
 # meok-eu-mobility-package-mcp
 
@@ -61,7 +60,6 @@ pip install meok-eu-mobility-package-mcp
 
 MIT © 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
 
-
 ## Configuration
 
 Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client config:
@@ -85,7 +83,6 @@ Once configured, ask your assistant, for example:
 - "Use `check_drivers_hours_eu` to …"
 - "Use `check_return_to_base_4w` to …"
 - "Use `check_vehicle_return_to_base_8w` to …"
-
 
 <!-- GEO-FOOTER:v1 -->
 
