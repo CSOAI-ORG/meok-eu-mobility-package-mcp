@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "meok-eu-mobility-package-mcp"
-version = "1.0.1"
+version = "1.0.2"
 description = "EU Mobility Package compliance — EU 561/2006 drivers' hours, 4-week return-to-base, Posted Workers Directive, IMI declaration, EU 165/2014 Smart Tachograph 2. 27 member states. By MEOK AI Labs."
 readme = "README.md"
 license = { text = "MIT" }
@@ -24,10 +24,10 @@ Homepage = "https://haulage.app"
 Repository = "https://github.com/CSOAI-ORG/meok-eu-mobility-package-mcp"
 
 [project.scripts]
-meok-eu-mobility-package-mcp = "server:main"
+meok-eu-mobility-package-mcp = "meok_eu_mobility_package_mcp.server:main"
 
 [tool.setuptools]
-py-modules = ["server"]
+packages = ["meok_eu_mobility_package_mcp"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
