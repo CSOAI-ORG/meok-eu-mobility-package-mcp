@@ -2,7 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from datetime import date, timedelta
-from server import (
+from meok_eu_mobility_package_mcp.server import (
     check_drivers_hours_eu, check_return_to_base_4w, check_vehicle_return_to_base_8w,
     check_cabotage_3in7, check_smart_tachograph_2_v2, check_imi_posted_worker_declaration,
     check_working_time_directive, generate_eu_compliance_pack, check_eu_aetr_third_country,
